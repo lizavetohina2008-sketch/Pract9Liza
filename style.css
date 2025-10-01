@@ -13,8 +13,8 @@ rem - относительно размера шрифта корневого э
 body {
     font-family: 'Arial', sans-serif; /* свой-ва для шрифта текста */
     line-height: 1.6; /* меж. строчный интервал */
-    color: #333; /* цвет текста */
-    background-color: #f8f9fa; /* цвет фона */
+    color: rgb(209, 0, 0); /* цвет текста */
+    background-color: #0b76e0; /* цвет фона */
 }
 
 /* Контейнер для центрирования контента */
@@ -28,7 +28,7 @@ body {
 /* Стили шапки */
 .header {
     background-color: #e74c3c;
-    color: white;
+    color: rgb(77, 3, 3);
     padding: 1rem 0;
 }
 
